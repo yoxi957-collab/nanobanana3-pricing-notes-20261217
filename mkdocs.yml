@@ -1,0 +1,5 @@
+site_name: Nano Banana 3.0 Pricing Guide
+theme:
+  name: readthedocs
+nav:
+  - Pricing Analysis: index.md
